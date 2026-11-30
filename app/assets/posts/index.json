@@ -1,5 +1,16 @@
 [
   {
+    "serial":35,
+    "slug": "grid-layout-responsive-guida-esempi",
+    "date": "2026-11-30",
+    "topic": "css",
+    "sub": "layout",
+    "title": "CSS Grid Layout: progettare layout bidimensionali e responsive",
+    "widget": "grid-playground",
+    "desc": "Progettare layout complessi e responsive non richiede necessariamente framework CSS o decine di media query. Vediamo come sfruttare CSS Grid Layout per organizzare righe, colonne e componenti attraverso le funzionalità native del browser.",
+    "body": "<p>Progettare layout complessi e responsive non richiede necessariamente framework CSS o decine di media query. Vediamo come sfruttare CSS Grid Layout per organizzare righe, colonne e componenti attraverso le funzionalità native del browser.</p><h3>Cos'è CSS Grid Layout</h3><p>CSS Grid Layout è un sistema di layout bidimensionale introdotto in CSS per organizzare gli elementi di un'interfaccia attraverso righe e colonne. A differenza delle tecniche di layout precedenti, permette di controllare simultaneamente entrambe le dimensioni, definendo esplicitamente la struttura all'interno della quale vengono posizionati gli elementi.</p><p>CSS Grid consente di separare la struttura semantica del documento HTML dalla sua organizzazione visiva, offrendo allo sviluppatore...</p>"
+  },
+  {
     "serial":34,
     "slug": "protocollo-metodi-http-funzionamento-caratteristiche",
     "date": "2026-11-30",

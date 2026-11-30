@@ -1,5 +1,16 @@
 [
   {
+    "serial":34,
+    "slug": "protocollo-metodi-http-funzionamento-caratteristiche",
+    "date": "2026-11-30",
+    "topic": "engineering",
+    "sub": "architecture",
+    "title": "HTTP: come funziona il protocollo alla base del Web",
+    "widget": "http-playground",
+    "desc": "Utilizzi HTTP ogni giorno, probabilmente senza prestare particolare attenzione a ciò che accade dietro ogni richiesta. Vediamo come funziona realmente il protocollo alla base del Web e come sfruttarne le caratteristiche per progettare applicazioni migliori.",
+    "body": "<p>Utilizzi HTTP ogni giorno, probabilmente senza prestare particolare attenzione a ciò che accade dietro ogni richiesta. Vediamo come funziona realmente il protocollo alla base del Web e come sfruttarne le caratteristiche per progettare applicazioni migliori.</p><h3>Cos'è il protocollo HTTP</h3><p> HTTP, acronimo di <em>HyperText Transfer Protocol</em>, è un protocollo di comunicazione a livello applicativo che rappresenta uno dei principali fondamenti del Web. Definisce le modalità attraverso le quali client e server possono scambiarsi informazioni, stabilendo la struttura dei messaggi e la semantica delle operazioni. </p><p> Originariamente progettato per il trasferimento di documenti ipertestuali, HTTP è oggi utilizzato per distribuire risorse di diversa natura, tra cui documenti HTML, immagini, fogli di stile, script, contenuti multimediali e dati strutturati. </p><p> Il protocollo costituisce inoltre...</p>"
+  },
+  {
     "serial":33,
     "slug": "var-let-const-differenza-variabili",
     "date": "2026-11-24",

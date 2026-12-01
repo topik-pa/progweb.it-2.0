@@ -1,5 +1,15 @@
 [
   {
+    "serial":37,
+    "slug": "git-version-control-guida-sviluppo",
+    "date": "2026-12-01",
+    "topic": "engineering",
+    "sub": "versioning",
+    "title": "Git: guida al version control e ai workflow di sviluppo",
+    "desc": "Utilizzare Git non significa soltanto eseguire add, commit e push. Vediamo come funziona realmente il controllo delle versioni e come sfruttare branch, merge, rebase e workflow per organizzare meglio lo sviluppo software.",
+    "body": "<p>Utilizzare Git non significa soltanto eseguire add, commit e push. Vediamo come funziona realmente il controllo delle versioni e come sfruttare branch, merge, rebase e workflow per organizzare meglio lo sviluppo software.</p><h3>Cos'è Git e a cosa serve</h3><p>Git è un sistema distribuito di controllo delle versioni, o <em>Distributed Version Control System</em> (DVCS), progettato per registrare l'evoluzione dei file di un progetto, mantenere una cronologia delle modifiche e facilitare la collaborazione tra più sviluppatori.</p><p>Il controllo delle versioni rappresenta una pratica fondamentale del Software Engineering, poiché consente di ricostruire lo stato di un progetto in differenti momenti della sua evoluzione, identificare le modifiche introdotte e gestire parallelamente differenti attività di sviluppo.</p><p>Attraverso Git è possibile...</p>"
+  },
+  {
     "serial":36,
     "slug": "manipolare-dom-document-object-model",
     "date": "2026-12-01",

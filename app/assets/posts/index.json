@@ -1,5 +1,16 @@
 [
   {
+    "serial":36,
+    "slug": "manipolare-dom-document-object-model",
+    "date": "2026-12-01",
+    "topic": "javascript",
+    "sub": "dom",
+    "title": "JavaScript DOM: comprendere e manipolare il Document Object Model",
+    "widget": "dom-playground",
+    "desc": "Ogni volta che JavaScript modifica una pagina web, interagisce con il DOM. Vediamo come funziona il Document Object Model e come sfruttare le sue API per sviluppare interfacce dinamiche, performanti e sicure, anche senza utilizzare framework.",
+    "body": "<p>Ogni volta che JavaScript modifica una pagina web, interagisce con il DOM. Vediamo come funziona il Document Object Model e come sfruttare le sue API per sviluppare interfacce dinamiche, performanti e sicure, anche senza utilizzare framework.</p><h3>Cos'è il DOM: Document Object Model</h3><p>Il DOM, acronimo di <em>Document Object Model</em>, è un modello a oggetti che rappresenta la struttura di un documento e definisce le interfacce attraverso le quali un programma può accedere ai suoi contenuti, modificarli e interagire con essi.</p><p>Nel contesto dello sviluppo web, il DOM permette a JavaScript di interagire con i documenti HTML, trasformando una pagina inizialmente statica in...</p>"
+  },
+  {
     "serial":35,
     "slug": "grid-layout-responsive-guida-esempi",
     "date": "2026-11-30",

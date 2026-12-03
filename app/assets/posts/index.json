@@ -1,5 +1,15 @@
 [
   {
+    "serial":38,
+    "slug": "guida-caratteristiche-funzionamento-esempi-codice",
+    "date": "2026-12-03",
+    "topic": "nodejs",
+    "sub": "fundamentals",
+    "title": "Node.js: cos'è, come funziona e come utilizzarlo nello sviluppo web",
+    "desc": "Node.js permette di utilizzare JavaScript ben oltre i confini del browser, ma cosa accade realmente quando viene eseguita un'applicazione? Vediamo come funziona il runtime, dall'Event Loop alla gestione delle operazioni concorrenti, e come sfruttarne le caratteristiche nello sviluppo web.",
+    "body": "<p>Node.js permette di utilizzare JavaScript ben oltre i confini del browser, ma cosa accade realmente quando viene eseguita un'applicazione? Vediamo come funziona il runtime, dall'Event Loop alla gestione delle operazioni concorrenti, e come sfruttarne le caratteristiche nello sviluppo web.</p><h3>Cos'è Node.js</h3><p>Node.js è un ambiente di esecuzione JavaScript open source e multipiattaforma che permette di eseguire codice JavaScript al di fuori del browser. Basato sul motore V8, integra le funzionalità del linguaggio con un insieme di API dedicate all'interazione con il sistema operativo, il filesystem, la rete e altre risorse di sistema.</p><p>La principale caratteristica di Node.js riguarda il suo modello di esecuzione <em>event-driven e non-blocking</em>, progettato per gestire efficientemente numerose operazioni concorrenti, soprattutto quando queste comportano attività...</p>"
+  },
+  {
     "serial":37,
     "slug": "git-version-control-guida-sviluppo",
     "date": "2026-12-01",

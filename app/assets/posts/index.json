@@ -1,5 +1,15 @@
 [
   {
+    "serial":39,
+    "slug": "protocollo-https-funzionamento-guida-esempi",
+    "date": "2026-12-03",
+    "topic": "security",
+    "sub": "fundamentals",
+    "title": "HTTPS: come funziona e perché è fondamentale per la sicurezza del Web",
+    "desc": "Utilizzare HTTPS è ormai un requisito fondamentale dello sviluppo web, ma cosa accade realmente quando viene stabilita una connessione sicura? Vediamo come funzionano TLS, i certificati digitali e i meccanismi che permettono di proteggere le comunicazioni tra client e server.",
+    "body": "<p>Utilizzare HTTPS è ormai un requisito fondamentale dello sviluppo web, ma cosa accade realmente quando viene stabilita una connessione sicura? Vediamo come funzionano TLS, i certificati digitali e i meccanismi che permettono di proteggere le comunicazioni tra client e server.</p><h3>Cos'è HTTPS</h3><p>HTTPS, acronimo di <em>HyperText Transfer Protocol Secure</em>, identifica una comunicazione HTTP protetta attraverso TLS (Transport Layer Security). Il suo obiettivo consiste nel garantire la riservatezza e l'integrità dei dati trasmessi tra client e server, consentendo inoltre al client di verificare l'identità del servizio remoto.</p>\n\n  <p>HTTPS mantiene la semantica del protocollo HTTP: metodi, header, codici di stato e contenuti delle richieste continuano a svolgere le medesime funzioni. Ciò che cambia è il meccanismo attraverso il quale queste informazioni vengono...</p>"
+  },
+  {
     "serial":38,
     "slug": "guida-caratteristiche-funzionamento-esempi-codice",
     "date": "2026-12-03",

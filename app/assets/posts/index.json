@@ -1,5 +1,16 @@
 [
   {
+    "serial":40,
+    "slug": "event-loop-funzionamento-esecuzione-asincrona",
+    "date": "2026-12-03",
+    "topic": "javascript",
+    "sub": "fundamentals",
+    "widget": "event-loop-playground",
+    "title": "JavaScript Event Loop: come funziona il modello di esecuzione asincrona",
+    "desc": "Perché una Promise viene elaborata prima di un setTimeout con ritardo pari a zero? Vediamo come funziona l'Event Loop di JavaScript, come vengono organizzate le operazioni asincrone e quali conseguenze ha questo meccanismo sulle prestazioni delle applicazioni web.",
+    "body": "<p>Perché una Promise viene elaborata prima di un setTimeout con ritardo pari a zero? Vediamo come funziona l'Event Loop di JavaScript, come vengono organizzate le operazioni asincrone e quali conseguenze ha questo meccanismo sulle prestazioni delle applicazioni web.</p>"
+  },
+  {
     "serial":39,
     "slug": "protocollo-https-funzionamento-guida-esempi",
     "date": "2026-12-03",

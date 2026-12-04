@@ -1,5 +1,16 @@
 [
   {
+    "serial":42,
+    "slug": "guida-responsive-web-design",
+    "date": "2026-12-04",
+    "topic": "css",
+    "sub": "layout",
+    "widget": "responsive-design-playground",
+    "title": "Responsive Web Design: guida CSS e approccio Mobile-first",
+    "desc": "Progettare un'interfaccia responsive significa molto più che aggiungere qualche Media Query al foglio di stile. Vediamo come utilizzare layout fluidi, Flexbox, Grid e Container Queries per realizzare applicazioni web capaci di adattarsi realmente allo spazio disponibile.",
+    "body": "<p>Progettare un'interfaccia responsive significa molto più che aggiungere qualche Media Query al foglio di stile. Vediamo come utilizzare layout fluidi, Flexbox, Grid e Container Queries per realizzare applicazioni web capaci di adattarsi realmente allo spazio disponibile.</p><h3>Cos'è il Responsive Web Design</h3><p>Il Responsive Web Design (RWD) è una metodologia di progettazione e sviluppo delle interfacce web finalizzata alla realizzazione di pagine capaci di adattarsi alle differenti dimensioni dello spazio disponibile, alle caratteristiche dei dispositivi e alle modalità di interazione dell'utente.</p><p>Il termine è stato introdotto da Ethan Marcotte nel 2010 attraverso un articolo pubblicato su A List Apart, nel quale...</p>"
+  },
+  {
     "serial":41,
     "slug": "software-architecture-principi-modelli",
     "date": "2026-12-04",

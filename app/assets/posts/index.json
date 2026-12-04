@@ -1,5 +1,15 @@
 [
   {
+    "serial":41,
+    "slug": "software-architecture-principi-modelli",
+    "date": "2026-12-04",
+    "topic": "engineering",
+    "sub": "architecture",
+    "title": "Software Architecture: principi fondamentali e modelli architetturali",
+    "desc": "Progettare un'applicazione significa molto più che scegliere un framework e organizzare il codice in directory. Vediamo quali sono i principi fondamentali della Software Architecture e come utilizzarli per realizzare sistemi manutenibili, affidabili e capaci di evolvere.",
+    "body": "<p>Progettare un'applicazione significa molto più che scegliere un framework e organizzare il codice in directory. Vediamo quali sono i principi fondamentali della Software Architecture e come utilizzarli per realizzare sistemi manutenibili, affidabili e capaci di evolvere.</p><h3>Cos'è la Software Architecture</h3><p>La Software Architecture, o architettura software, rappresenta l'insieme delle strutture fondamentali attraverso le quali viene organizzato un sistema software, comprendendo i suoi componenti, le relazioni tra essi, le responsabilità assegnate e le decisioni che ne influenzano il comportamento e...</p>"
+  },
+  {
     "serial":40,
     "slug": "event-loop-funzionamento-esecuzione-asincrona",
     "date": "2026-12-03",
@@ -8,7 +18,7 @@
     "widget": "event-loop-playground",
     "title": "JavaScript Event Loop: come funziona il modello di esecuzione asincrona",
     "desc": "Perché una Promise viene elaborata prima di un setTimeout con ritardo pari a zero? Vediamo come funziona l'Event Loop di JavaScript, come vengono organizzate le operazioni asincrone e quali conseguenze ha questo meccanismo sulle prestazioni delle applicazioni web.",
-    "body": "<p>Perché una Promise viene elaborata prima di un setTimeout con ritardo pari a zero? Vediamo come funziona l'Event Loop di JavaScript, come vengono organizzate le operazioni asincrone e quali conseguenze ha questo meccanismo sulle prestazioni delle applicazioni web.</p>"
+    "body": "<p>Perché una Promise viene elaborata prima di un setTimeout con ritardo pari a zero? Vediamo come funziona l'Event Loop di JavaScript, come vengono organizzate le operazioni asincrone e quali conseguenze ha questo meccanismo sulle prestazioni delle applicazioni web.</p><h3>Cos'è l'Event Loop in JavaScript</h3><p>L'Event Loop è il meccanismo attraverso il quale un ambiente di esecuzione JavaScript coordina l'elaborazione delle attività, degli eventi e delle operazioni asincrone, consentendo al codice di interagire con risorse esterne senza dover necessariamente attendere il completamento di ciascuna...</p>"
   },
   {
     "serial":39,

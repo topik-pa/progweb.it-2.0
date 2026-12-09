@@ -1,6 +1,6 @@
 [
   {
-    "serial":38,
+    "serial":43,
     "slug": "metodi-array-map-filter-reduce",
     "date": "2026-12-09",
     "topic": "javascript",
@@ -8,6 +8,58 @@
     "title": "JavaScript map(), filter() e reduce(): una guida pratica",
     "desc": "Saper manipolare gli array in JavaScript significa anche saper scegliere il metodo più appropriato per elaborarne i dati. Vediamo come utilizzare map(), filter() e reduce() per scrivere codice dichiarativo, leggibile e facilmente manutenibile, senza trascurare le implicazioni sulle performance.",
     "body": "<p>Saper manipolare gli array in JavaScript significa anche saper scegliere il metodo più appropriato per elaborarne i dati. Vediamo come utilizzare map(), filter() e reduce() per scrivere codice dichiarativo, leggibile e facilmente manutenibile, senza trascurare le implicazioni sulle performance.</p><h3>Elaborare gli array con un approccio dichiarativo</h3><p>I metodi <code>map()</code>, <code>filter()</code> e <code>reduce()</code> fanno parte di <code>Array.prototype</code> e rappresentano alcuni degli strumenti più utilizzati per elaborare collezioni di dati in JavaScript. Il loro principale vantaggio consiste nella possibilità di descrivere <em>quale risultato ottenere</em>, anziché specificare tutti i passaggi necessari per ottenerlo...</p>"
+  },
+  {
+    "serial":42,
+    "slug": "guida-responsive-web-design",
+    "date": "2026-12-04",
+    "topic": "css",
+    "sub": "layout",
+    "widget": "responsive-design-playground",
+    "title": "Responsive Web Design: guida CSS e approccio Mobile-first",
+    "desc": "Progettare un'interfaccia responsive significa molto più che aggiungere qualche Media Query al foglio di stile. Vediamo come utilizzare layout fluidi, Flexbox, Grid e Container Queries per realizzare applicazioni web capaci di adattarsi realmente allo spazio disponibile.",
+    "body": "<p>Progettare un'interfaccia responsive significa molto più che aggiungere qualche Media Query al foglio di stile. Vediamo come utilizzare layout fluidi, Flexbox, Grid e Container Queries per realizzare applicazioni web capaci di adattarsi realmente allo spazio disponibile.</p><h3>Cos'è il Responsive Web Design</h3><p>Il Responsive Web Design (RWD) è una metodologia di progettazione e sviluppo delle interfacce web finalizzata alla realizzazione di pagine capaci di adattarsi alle differenti dimensioni dello spazio disponibile, alle caratteristiche dei dispositivi e alle modalità di interazione dell'utente.</p><p>Il termine è stato introdotto da Ethan Marcotte nel 2010 attraverso un articolo pubblicato su A List Apart, nel quale...</p>"
+  },
+  {
+    "serial":41,
+    "slug": "software-architecture-principi-modelli",
+    "date": "2026-12-04",
+    "topic": "engineering",
+    "sub": "architecture",
+    "title": "Software Architecture: principi fondamentali e modelli architetturali",
+    "desc": "Progettare un'applicazione significa molto più che scegliere un framework e organizzare il codice in directory. Vediamo quali sono i principi fondamentali della Software Architecture e come utilizzarli per realizzare sistemi manutenibili, affidabili e capaci di evolvere.",
+    "body": "<p>Progettare un'applicazione significa molto più che scegliere un framework e organizzare il codice in directory. Vediamo quali sono i principi fondamentali della Software Architecture e come utilizzarli per realizzare sistemi manutenibili, affidabili e capaci di evolvere.</p><h3>Cos'è la Software Architecture</h3><p>La Software Architecture, o architettura software, rappresenta l'insieme delle strutture fondamentali attraverso le quali viene organizzato un sistema software, comprendendo i suoi componenti, le relazioni tra essi, le responsabilità assegnate e le decisioni che ne influenzano il comportamento e...</p>"
+  },
+  {
+    "serial":40,
+    "slug": "event-loop-funzionamento-esecuzione-asincrona",
+    "date": "2026-12-03",
+    "topic": "javascript",
+    "sub": "fundamentals",
+    "widget": "event-loop-playground",
+    "title": "JavaScript Event Loop: come funziona il modello di esecuzione asincrona",
+    "desc": "Perché una Promise viene elaborata prima di un setTimeout con ritardo pari a zero? Vediamo come funziona l'Event Loop di JavaScript, come vengono organizzate le operazioni asincrone e quali conseguenze ha questo meccanismo sulle prestazioni delle applicazioni web.",
+    "body": "<p>Perché una Promise viene elaborata prima di un setTimeout con ritardo pari a zero? Vediamo come funziona l'Event Loop di JavaScript, come vengono organizzate le operazioni asincrone e quali conseguenze ha questo meccanismo sulle prestazioni delle applicazioni web.</p><h3>Cos'è l'Event Loop in JavaScript</h3><p>L'Event Loop è il meccanismo attraverso il quale un ambiente di esecuzione JavaScript coordina l'elaborazione delle attività, degli eventi e delle operazioni asincrone, consentendo al codice di interagire con risorse esterne senza dover necessariamente attendere il completamento di ciascuna...</p>"
+  },
+  {
+    "serial":39,
+    "slug": "protocollo-https-funzionamento-guida-esempi",
+    "date": "2026-12-03",
+    "topic": "security",
+    "sub": "fundamentals",
+    "title": "HTTPS: come funziona e perché è fondamentale per la sicurezza del Web",
+    "desc": "Utilizzare HTTPS è ormai un requisito fondamentale dello sviluppo web, ma cosa accade realmente quando viene stabilita una connessione sicura? Vediamo come funzionano TLS, i certificati digitali e i meccanismi che permettono di proteggere le comunicazioni tra client e server.",
+    "body": "<p>Utilizzare HTTPS è ormai un requisito fondamentale dello sviluppo web, ma cosa accade realmente quando viene stabilita una connessione sicura? Vediamo come funzionano TLS, i certificati digitali e i meccanismi che permettono di proteggere le comunicazioni tra client e server.</p><h3>Cos'è HTTPS</h3><p>HTTPS, acronimo di <em>HyperText Transfer Protocol Secure</em>, identifica una comunicazione HTTP protetta attraverso TLS (Transport Layer Security). Il suo obiettivo consiste nel garantire la riservatezza e l'integrità dei dati trasmessi tra client e server, consentendo inoltre al client di verificare l'identità del servizio remoto.</p>\n\n  <p>HTTPS mantiene la semantica del protocollo HTTP: metodi, header, codici di stato e contenuti delle richieste continuano a svolgere le medesime funzioni. Ciò che cambia è il meccanismo attraverso il quale queste informazioni vengono...</p>"
+  },
+  {
+    "serial":38,
+    "slug": "guida-caratteristiche-funzionamento-esempi-codice",
+    "date": "2026-12-03",
+    "topic": "nodejs",
+    "sub": "fundamentals",
+    "title": "Node.js: cos'è, come funziona e come utilizzarlo nello sviluppo web",
+    "desc": "Node.js permette di utilizzare JavaScript ben oltre i confini del browser, ma cosa accade realmente quando viene eseguita un'applicazione? Vediamo come funziona il runtime, dall'Event Loop alla gestione delle operazioni concorrenti, e come sfruttarne le caratteristiche nello sviluppo web.",
+    "body": "<p>Node.js permette di utilizzare JavaScript ben oltre i confini del browser, ma cosa accade realmente quando viene eseguita un'applicazione? Vediamo come funziona il runtime, dall'Event Loop alla gestione delle operazioni concorrenti, e come sfruttarne le caratteristiche nello sviluppo web.</p><h3>Cos'è Node.js</h3><p>Node.js è un ambiente di esecuzione JavaScript open source e multipiattaforma che permette di eseguire codice JavaScript al di fuori del browser. Basato sul motore V8, integra le funzionalità del linguaggio con un insieme di API dedicate all'interazione con il sistema operativo, il filesystem, la rete e altre risorse di sistema.</p><p>La principale caratteristica di Node.js riguarda il suo modello di esecuzione <em>event-driven e non-blocking</em>, progettato per gestire efficientemente numerose operazioni concorrenti, soprattutto quando queste comportano attività...</p>"
   },
   {
     "serial":37,

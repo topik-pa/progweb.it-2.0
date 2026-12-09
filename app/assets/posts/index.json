@@ -1,5 +1,15 @@
 [
   {
+    "serial":38,
+    "slug": "metodi-array-map-filter-reduce",
+    "date": "2026-12-09",
+    "topic": "javascript",
+    "sub": "data",
+    "title": "JavaScript map(), filter() e reduce(): una guida pratica",
+    "desc": "Saper manipolare gli array in JavaScript significa anche saper scegliere il metodo più appropriato per elaborarne i dati. Vediamo come utilizzare map(), filter() e reduce() per scrivere codice dichiarativo, leggibile e facilmente manutenibile, senza trascurare le implicazioni sulle performance.",
+    "body": "<p>Saper manipolare gli array in JavaScript significa anche saper scegliere il metodo più appropriato per elaborarne i dati. Vediamo come utilizzare map(), filter() e reduce() per scrivere codice dichiarativo, leggibile e facilmente manutenibile, senza trascurare le implicazioni sulle performance.</p><h3>Elaborare gli array con un approccio dichiarativo</h3><p>I metodi <code>map()</code>, <code>filter()</code> e <code>reduce()</code> fanno parte di <code>Array.prototype</code> e rappresentano alcuni degli strumenti più utilizzati per elaborare collezioni di dati in JavaScript. Il loro principale vantaggio consiste nella possibilità di descrivere <em>quale risultato ottenere</em>, anziché specificare tutti i passaggi necessari per ottenerlo...</p>"
+  },
+  {
     "serial":37,
     "slug": "git-version-control-guida-sviluppo",
     "date": "2026-12-01",

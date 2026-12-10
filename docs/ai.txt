@@ -24,3 +24,9 @@ sezione link utili (per approfondire maggiormente la questione)
 Alla fine suggeriscimi il testo del titolo, una introduzione informale (1 o 2 frasi), una serie di keywords, uno slug e una description (da inserire in meta=description)
 
 Tutti i contenuti che mi fornisci devono essere prodotti facendo attenzione alla SEO: saranno ospitati in un blog tematico e quindi è necessario fare attenzione a questo aspetto.
+
+Deve essere possibile leggere l'articolo in un tempo di 5-7 minuti
+
+
+
+In base alle impostazioni di progetto, scrivimi l'articolo per la sezione *** di argomento ***

@@ -1,5 +1,16 @@
 [
   {
+    "serial":44,
+    "slug": "cross-site-scripting-xss",
+    "date": "2026-12-10",
+    "topic": "security",
+    "sub": "vulnerabilities",
+    "widget": "xss-playground",
+    "title": "Cross-Site Scripting (XSS): cause, scenari e prevenzione",
+    "desc": "Basta una gestione non sicura dei dati per trasformare una semplice funzionalità web in una vulnerabilità XSS. Vediamo come nasce il Cross-Site Scripting, quali scenari può determinare e come prevenirlo nelle moderne applicazioni web.",
+    "body": "<p>Basta una gestione non sicura dei dati per trasformare una semplice funzionalità web in una vulnerabilità XSS. Vediamo come nasce il Cross-Site Scripting, quali scenari può determinare e come prevenirlo nelle moderne applicazioni web.</p><h3>Cos'è il Cross-Site Scripting (XSS)</h3><p>Il Cross-Site Scripting (XSS) è una vulnerabilità di sicurezza che permette a un attaccante di eseguire codice JavaScript non autorizzato nel browser degli utenti di un'applicazione web. Si verifica quando l'applicazione incorpora dati non attendibili all'interno di una pagina senza trattarli adeguatamente.</p><p>A differenza di altre vulnerabilità che colpiscono direttamente il server, un attacco XSS interessa principalmente il contesto di esecuzione del browser. Il codice iniettato può operare con...</p>"
+  },
+  {
     "serial":43,
     "slug": "metodi-array-map-filter-reduce",
     "date": "2026-12-09",

@@ -1,5 +1,15 @@
 [
   {
+    "serial":45,
+    "slug": "scope-globale-lessicale-funzione-blocco",
+    "date": "2026-12-11",
+    "topic": "javascript",
+    "sub": "functions",
+    "title": "JavaScript Scope: global, function e block scope",
+    "desc": "Lo scope determina dove una variabile è accessibile all'interno di un programma JavaScript. Comprenderne il funzionamento è fondamentale per evitare collisioni tra identificatori, gestire correttamente lo stato e progettare codice con responsabilità ben delimitate.",
+    "body": "<p>Lo scope determina dove una variabile è accessibile all'interno di un programma JavaScript. Comprenderne il funzionamento è fondamentale per evitare collisioni tra identificatori, gestire correttamente lo stato e progettare codice con responsabilità ben delimitate.</p><h3>Cos'è lo scope in JavaScript</h3><p>Lo <em>scope</em> definisce l'area di un programma nella quale un identificatore, come il nome di una variabile, di una funzione o di una classe, può essere risolto e utilizzato. Rappresenta quindi un meccanismo fondamentale per delimitare la visibilità dei dati e organizzare il codice.</p><p>JavaScript distingue quattro principali tipologie di scope...</p>"
+  },
+  {
     "serial":44,
     "slug": "cross-site-scripting-xss",
     "date": "2026-12-10",

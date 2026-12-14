@@ -1,5 +1,16 @@
 [
   {
+    "serial":47,
+    "slug": "variabili-custom-properties-design-tokens",
+    "date": "2026-12-14",
+    "topic": "css",
+    "sub": "fundamentals",
+    "widget": "css-tokens-playground",
+    "title": "Variabili CSS: Custom Properties, design tokens e theming",
+    "desc": "Le CSS Custom Properties non sono semplicemente variabili attraverso le quali evitare la ripetizione dei valori nei fogli di stile. La loro integrazione con la cascata, l'ereditarietà e il DOM permette di costruire componenti configurabili, gestire temi dinamici e definire le fondamenta di un design system.",
+    "body": "<p>Le CSS Custom Properties non sono semplicemente variabili attraverso le quali evitare la ripetizione dei valori nei fogli di stile. La loro integrazione con la cascata, l'ereditarietà e il DOM permette di costruire componenti configurabili, gestire temi dinamici e definire le fondamenta di un design system.</p><h2>Cosa sono le CSS Custom Properties</h2><p>Le CSS Custom Properties, comunemente chiamate CSS Variables, permettono di definire proprietà personalizzate all'interno di un foglio di stile e di utilizzarne i valori attraverso la funzione <code>var()</code>. Il nome di una custom property deve iniziare con due trattini ed è case-sensitive...</p>"
+  },
+  {
     "serial":46,
     "slug": "rest-api-principi-progettazione-struttura",
     "date": "2026-12-14",

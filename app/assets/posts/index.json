@@ -1,5 +1,15 @@
 [
   {
+    "serial":46,
+    "slug": "rest-api-principi-progettazione-struttura",
+    "date": "2026-12-14",
+    "topic": "nodejs",
+    "sub": "http",
+    "title": "REST API con Node.js: principi, struttura e progettazione",
+    "desc": "Progettare una REST API non significa semplicemente esporre alcuni endpoint HTTP che restituiscono dati in formato JSON. Significa definire un'interfaccia coerente, prevedibile e capace di evolvere nel tempo, mantenendo disaccoppiati il client e l'implementazione del backend.",
+    "body": "<p>Progettare una REST API non significa semplicemente esporre alcuni endpoint HTTP che restituiscono dati in formato JSON. Significa definire un'interfaccia coerente, prevedibile e capace di evolvere nel tempo, mantenendo disaccoppiati il client e l'implementazione del backend.</p><h3>Cos'è una REST API</h3><p>REST (Representational State Transfer) è uno stile architetturale formalizzato da Roy Fielding nel 2000, pensato per la progettazione di sistemi distribuiti. Non rappresenta un protocollo, un framework o uno standard di implementazione, ma un insieme di vincoli architetturali che favoriscono il disaccoppiamento, la scalabilità e l'evoluzione indipendente dei componenti.</p><p>REST si basa su sei vincoli fondamentali...</p>"
+  },
+  {
     "serial":45,
     "slug": "scope-globale-lessicale-funzione-blocco",
     "date": "2026-12-11",

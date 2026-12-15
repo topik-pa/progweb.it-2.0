@@ -1,5 +1,15 @@
 [
   {
+    "serial":48,
+    "slug": "principi-solid-guida-pratica-progettazione",
+    "date": "2026-12-15",
+    "topic": "engineering",
+    "sub": "patterns",
+    "title": "Principi SOLID: guida pratica ai cinque principi di progettazione software",
+    "desc": "Scrivere codice funzionante è soltanto una parte dello sviluppo software. I principi SOLID offrono cinque criteri progettuali attraverso i quali ridurre l'accoppiamento, migliorare la manutenibilità e facilitare l'evoluzione di un'applicazione senza introdurre complessità non necessaria.",
+    "body": "<p>Scrivere codice funzionante è soltanto una parte dello sviluppo software. I principi SOLID offrono cinque criteri progettuali attraverso i quali ridurre l'accoppiamento, migliorare la manutenibilità e facilitare l'evoluzione di un'applicazione senza introdurre complessità non necessaria.</p><h3>Cosa sono i principi SOLID</h3><p>SOLID è un acronimo che identifica cinque principi di progettazione software, sistematizzati e divulgati da Robert C. Martin nell'ambito della programmazione orientata agli oggetti. Il loro obiettivo è favorire la realizzazione di sistemi caratterizzati da elevata coesione, basso accoppiamento e facilità di evoluzione.</p><p>I cinque principi sono:...</p>"
+  },
+  {
     "serial":47,
     "slug": "variabili-custom-properties-design-tokens",
     "date": "2026-12-14",

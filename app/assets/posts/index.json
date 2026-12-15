@@ -1,5 +1,16 @@
 [
   {
+    "serial":49,
+    "slug": "html-form-struttura-attributi-validazione",
+    "date": "2026-12-15",
+    "topic": "html",
+    "sub": "forms",
+    "widget": "html-forms-playground",
+    "title": "HTML Forms: struttura, attributi e validazione dei form",
+    "desc": "HTML mette a disposizione un sistema completo per raccogliere, validare e trasmettere dati, senza richiedere necessariamente l'intervento di JavaScript. Conoscerne le funzionalità native permette di progettare form più semplici, accessibili e robusti, riducendo la quantità di codice applicativo da mantenere.",
+    "body": "<p>HTML mette a disposizione un sistema completo per raccogliere, validare e trasmettere dati, senza richiedere necessariamente l'intervento di JavaScript. Conoscerne le funzionalità native permette di progettare form più semplici, accessibili e robusti, riducendo la quantità di codice applicativo da mantenere.</p><h3>La struttura semantica di un form HTML</h3><p>L'elemento <code>form</code> rappresenta una sezione del documento contenente controlli interattivi attraverso i quali l'utente può fornire informazioni. Il browser gestisce nativamente l'associazione dei controlli, la validazione dei valori e la costruzione dei dati da trasmettere al server.</p><p>Considera un form destinato alla registrazione di un nuovo account...</p>"
+  },
+  {
     "serial":48,
     "slug": "principi-solid-guida-pratica-progettazione",
     "date": "2026-12-15",

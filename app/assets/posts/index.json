@@ -1,5 +1,15 @@
 [
   {
+    "serial":50,
+    "slug": "git-strategie-branching-esempi-definizioni",
+    "date": "2026-12-16",
+    "topic": "engineering",
+    "sub": "versioning",
+    "title": "Strategie di branching in Git: Git Flow, GitHub Flow e Trunk-Based Development",
+    "desc": "Git permette di organizzare il lavoro secondo strategie molto differenti, ma non suggerisce quale adottare. La scelta di un branching model influisce sulla collaborazione tra sviluppatori, sulla frequenza dei rilasci e sulla capacità del team di integrare nuove funzionalità senza compromettere la stabilità del software.",
+    "body": "<p>Git permette di organizzare il lavoro secondo strategie molto differenti, ma non suggerisce quale adottare. La scelta di un branching model influisce sulla collaborazione tra sviluppatori, sulla frequenza dei rilasci e sulla capacità del team di integrare nuove funzionalità senza compromettere la stabilità del software.</p><h3>Cosa sono le Git Branching Strategies</h3><p>Una branching strategy definisce le convenzioni attraverso le quali un team organizza i rami di sviluppo di un repository Git. Stabilisce quando creare un branch, quale responsabilità attribuirgli, come integrare le modifiche e attraverso quale processo rendere disponibile una nuova versione del software.</p><p>Git offre i meccanismi necessari per gestire versioni e ramificazioni del codice, ma non impone uno specifico modello organizzativo. La scelta del workflow rappresenta quindi...</p>"
+  },
+  {
     "serial":49,
     "slug": "html-form-struttura-attributi-validazione",
     "date": "2026-12-15",
@@ -496,7 +506,7 @@
     "slug": "attributo-ping-definizione-esempi",
     "date": "2026-10-01",
     "topic": "html",
-    "sub": "",
+    "sub": "fundamentals",
     "title": "L'attributo 'ping': del tag <a> in HTML5: a cosa serve e come utilizzarlo",
     "desc": "Fin dalla sua pubblicazione HTML5 ha introdotto alcuni attributi che, seppur interessanti, non sono mai stati usati o compresi fino in fondo, l'attributo 'ping' è secondo me uno di questi.",
     "body": "<p>Fin dalla sua pubblicazione HTML5 ha introdotto alcuni attributi che, seppur interessanti, non sono mai stati usati o compresi fino in fondo, l'attributo 'ping' è secondo me uno di questi.</p><h3><em>Definizione</em>: cos'è l'attributo \"ping\"?</h3><p>L'attributo \"ping\", introdotto in HTML5, è un attributo poco utilizzato del tag &lt;a&gt;. Molto semplicemente,<em> serve a specificare una serie di URL che verranno richiamati automaticamente quando un link viene seguito dall'utente</em> (al \"click\", per intenderci). Questo attributo può essere utile in diverse situazioni, in particolare per scopi di monitoraggio e analisi.</p><h3><em>Utilizzo</em>: come utilizzare l'attributo \"ping\"</h3><p>Spesso è utile sapere se un utente ha cliccato un dato link (tipicamente un link che punta ad una risorsa esterna al nostro sito, sulla quale non abbiamo  controllo). In questi casi, il comportamento dell'utente viene tracciato...</p>"

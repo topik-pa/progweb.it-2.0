@@ -6,7 +6,7 @@ H - Corpo del testo
 H - Testo social
 
 
-<section><h2>Playground (widget dinamico)</h2><p>Prova a sperimentare quanto hai appena appreso utilizzando il seguente tool dinamico.</p><dom-playground id=\"widget\"></dom-playground></section>
+<section><h2>HTML Forms Playground</h2><p>Sperimenta con gli attributi HTML, la Constraint Validation API e la serializzazione dei dati attraverso FormData.</p><html-forms-playground id=\"widget\"></html-forms-playground></section>
 
 
 Per un blog di programmazione web di nome "Programmazione web italia: codice, metodologie e idee dal mondo dello Sviluppo Web", scrivimi il testo per un articolo nella sezione [sezione] su [argomento].

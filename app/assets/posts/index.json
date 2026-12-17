@@ -1,5 +1,15 @@
 [
   {
+    "serial":51,
+    "slug": "software-testing-strategie-livelli-test",
+    "date": "2026-12-17",
+    "topic": "engineering",
+    "sub": "testing",
+    "title": "Software Testing: strategie e livelli di test",
+    "desc": "Scrivere test automatici non significa semplicemente verificare che il codice funzioni. Significa costruire un sistema di verifiche attraverso il quale individuare regressioni, ridurre il rischio delle modifiche e far evolvere il software con maggiore sicurezza. Vediamo come organizzare una strategia di testing efficace, scegliendo il livello di test più appropriato per ogni scenario.",
+    "body": "<p>Scrivere test automatici non significa semplicemente verificare che il codice funzioni. Significa costruire un sistema di verifiche attraverso il quale individuare regressioni, ridurre il rischio delle modifiche e far evolvere il software con maggiore sicurezza. Vediamo come organizzare una strategia di testing efficace, scegliendo il livello di test più appropriato per ogni scenario.</p><h3>Cos'è il Software Testing</h3><p>Il Software Testing comprende l'insieme delle attività attraverso le quali vengono valutati il comportamento, la correttezza e le caratteristiche qualitative di un sistema software. Il suo obiettivo non è dimostrare l'assenza di difetti, ma individuare problemi e fornire informazioni attendibili sui rischi associati all'utilizzo e all'evoluzione del sistema.</p><p>In un processo di sviluppo moderno, i test costituiscono parte integrante del...</p>"
+  },
+  {
     "serial":50,
     "slug": "git-strategie-branching-esempi-definizioni",
     "date": "2026-12-16",

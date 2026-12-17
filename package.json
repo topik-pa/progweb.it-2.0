@@ -41,7 +41,7 @@
   },
   "devDependencies": {
     "css-loader": "^7.1.2",
-    "css-minimizer-webpack-plugin": "^8.0.0",
+    "css-minimizer-webpack-plugin": "^5.0.1",
     "eslint": "^9.39.1",
     "globals": "^16.5.0",
     "mini-css-extract-plugin": "^2.9.4",

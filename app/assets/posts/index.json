@@ -1,5 +1,15 @@
 [
   {
+    "serial":52,
+    "slug": "accessibilita-html-semantico-attributi-aria",
+    "date": "2026-12-18",
+    "topic": "html",
+    "sub": "accessibility",
+    "title": "HTML Accessibility: semantica, ARIA e accessibilità web",
+    "desc": "L'accessibilità web inizia dalla struttura del documento HTML, prima ancora di coinvolgere CSS e JavaScript. Vediamo come utilizzare correttamente gli elementi semantici, gestire le interazioni e ricorrere ad ARIA quando le funzionalità native del browser non sono sufficienti.",
+    "body": "<p>L'accessibilità web inizia dalla struttura del documento HTML, prima ancora di coinvolgere CSS e JavaScript. Vediamo come utilizzare correttamente gli elementi semantici, gestire le interazioni e ricorrere ad ARIA quando le funzionalità native del browser non sono sufficienti.</p><h3>Dal DOM all'accessibility tree</h3><p>Un'interfaccia graficamente corretta non è necessariamente accessibile. Il browser interpreta il documento HTML e, a partire dal DOM e dalle informazioni di rendering, costruisce un'ulteriore rappresentazione: l'<em>accessibility tree</em>. Attraverso le API di accessibilità della piattaforma, questa struttura mette a disposizione delle tecnologie assistive le informazioni necessarie per interpretare e interagire con la pagina.</p><p>Per un controllo interattivo...</p>"
+  },
+  {
     "serial":51,
     "slug": "software-testing-strategie-livelli-test",
     "date": "2026-12-17",

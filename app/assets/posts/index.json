@@ -1,5 +1,15 @@
 [
   {
+    "serial":53,
+    "slug": "cascade-layers-specificita-precedenza",
+    "date": "2026-12-22",
+    "topic": "css",
+    "sub": "cascade",
+    "title": "CSS @layer: Cascade Layers, specificità e precedenza",
+    "desc": "Gestire la precedenza delle regole CSS diventa progressivamente più complesso con la crescita di un'applicazione. I Cascade Layers, introdotti attraverso la direttiva @layer, permettono di organizzare esplicitamente la cascata, riducendo la dipendenza dalla specificità dei selettori e dall'ordine delle singole regole.",
+    "body": "<p>Gestire la precedenza delle regole CSS diventa progressivamente più complesso con la crescita di un'applicazione. I Cascade Layers, introdotti attraverso la direttiva @layer, permettono di organizzare esplicitamente la cascata, riducendo la dipendenza dalla specificità dei selettori e dall'ordine delle singole regole.</p><h3>Cosa sono i Cascade Layers</h3><p>I <em>Cascade Layers</em> introducono un livello di organizzazione esplicito all'interno di ciascuna origine della cascata. Attraverso <code>@layer</code> puoi raggruppare le regole in livelli ai quali viene assegnata una precedenza, indipendentemente dalla specificità dei selettori appartenenti agli altri layer.</p><p>La specificità dei selettori CSS è uno dei criteri attraverso i quali il browser risolve i conflitti tra dichiarazioni che interessano...</p>"
+  },
+  {
     "serial":52,
     "slug": "accessibilita-html-semantico-attributi-aria",
     "date": "2026-12-18",

@@ -1,5 +1,15 @@
 [
   {
+    "serial":54,
+    "slug": "promise-with-resolvers-codice-asincrono",
+    "date": "2026-12-22",
+    "topic": "javascript",
+    "sub": "asynchronous",
+    "title": "JavaScript Promise.withResolvers(): sintassi ed esempi",
+    "desc": "Non sempre il momento in cui crei una promise coincide con quello in cui puoi determinarne il risultato. Il metodo Promise.withResolvers(), introdotto in ECMAScript 2024, semplifica la gestione delle operazioni asincrone controllate da eventi, callback e condizioni esterne.",
+    "body": "<p>Non sempre il momento in cui crei una promise coincide con quello in cui puoi determinarne il risultato. Il metodo Promise.withResolvers(), introdotto in ECMAScript 2024, semplifica la gestione delle operazioni asincrone controllate da eventi, callback e condizioni esterne.</p><h3>Cos'è Promise.withResolvers()</h3><p><code>Promise.withResolvers()</code> è un metodo statico che crea una nuova promise e restituisce, insieme a essa, le funzioni che permettono di risolverla o rifiutarla. Non accetta argomenti e restituisce un oggetto con tre proprietà...</p>"
+  },
+  {
     "serial":53,
     "slug": "cascade-layers-specificita-precedenza",
     "date": "2026-12-22",
